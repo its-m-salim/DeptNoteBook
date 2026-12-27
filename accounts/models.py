@@ -8,3 +8,7 @@ class User(AbstractUser):
 
     def __str__(self):
         return self.shop_name
+
+
+class Profile(models.Model):
+    user = models.ForeignKey(User, on_delete=models.CASCADE)
